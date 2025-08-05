@@ -1,0 +1,18 @@
+source: 
+  type: sql 
+  location: 
+    host: YOUR_ORACLE_HOST_HERE
+    port: 1521
+    service_name: YOUR_SERVICE_NAME_HERE
+    credential: YOUR_SECRET_HERE
+  tables: 
+  - name: Test1
+    where: 
+    output:  
+    active: true
+    max_column: Test1_ID, Modified_Date
+  storage:
+    type: delta
+    container: test_container
+    container_path: /bronze/tables
+    schema: test_bronze
